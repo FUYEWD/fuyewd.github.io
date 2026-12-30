@@ -2,7 +2,7 @@
    Fill SHEET_ID with the ID from docs.google.com/spreadsheets/d/ID/edit. */
 (() => {
   'use strict';
-  const SHEET_ID = ""; // Set once when Google Sheet is ready.
+  const SHEET_ID = "12ztnfl7UkroXhel7uyCVJWthn27FoOUCIGHq_C4nQ1M"; // Public portfolio data (read-only for visitors).
   const SHEET_NAME = "Portfolio";
   const INTERVAL_MS = 60000;
   const root = document.documentElement;
@@ -48,6 +48,7 @@
       probe.src=image;
     }
     root.dataset.cmsStatus = "synced";
+    root.dataset.cmsRows = String(records.size);
     root.dataset.cmsUpdated = new Date().toISOString();
   }
   let active = false;
